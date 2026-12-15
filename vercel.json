@@ -1,6 +1,9 @@
 {
   "rewrites": [
     { "source": "/towing-near-me", "destination": "/towing-near-me.html" },
+    { "source": "/towing-owings-mills-md", "destination": "/towing-owings-mills-md.html" },
+    { "source": "/towing-pikesville-md", "destination": "/towing-pikesville-md.html" },
+    { "source": "/towing-westminster-md", "destination": "/towing-westminster-md.html" },
     { "source": "/about", "destination": "/about.html" },
     { "source": "/contact", "destination": "/contact.html" },
     { "source": "/heavy-duty-towing", "destination": "/heavy-duty-towing.html" },

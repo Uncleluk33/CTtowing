@@ -432,6 +432,14 @@ nav {
 
 .area-item:hover { background: var(--dark); color: var(--red); }
 
+a.area-item { display: block; color: var(--red); }
+
+.section p a,
+.section .features-list a,
+.areas-inner p a {
+  color: var(--red);
+}
+
 /* REVIEWS */
 .reviews-grid {
   display: grid;
